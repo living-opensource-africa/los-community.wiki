@@ -27,7 +27,7 @@ This section will allow members to access their Living Open Source Member portal
 A place for the community to plan, assign tasks and schedule events for the community.
 These events will range from meetups, conferences, projects among other things.
 
-We as the Open Source Community, love to share not just code, but the knowledge to extend the use of that code too. Hence, our bold move to ever dare build some a platform.
+We as the Open Source Community, love to share not just code, but the knowledge to extend the use of that code too. Hence, our bold move to ever dare build such a platform.
 
 ***
 
