@@ -10,7 +10,7 @@ The platform will have 3 main components with three user groups
 
 ### meetapp
 
-Meetapp is a video/audio/text platform for online conferencing, training and meetups. Its a standalone project host at [GitHub - meetapp](https://github.com/living-opensource-zambia/meetapp). This module makes it possible to have a class room like experience from a remote location, with the interactivity of being in the same room with the trainer.
+Meetapp is a video/audio/text platform for online conferencing, training and meetups. Its a standalone project hosted at [GitHub - meetapp](https://github.com/living-opensource-zambia/meetapp). This module makes it possible to have a class room like experience from a remote location, with the interactivity of being in the same room with the trainer.
 Meetapp also allows for broadcasting a meetup/event live on youtube, this feature will be used to allow none members of the community to live stream the communities events from youtube.
 
 ### Member Portal
